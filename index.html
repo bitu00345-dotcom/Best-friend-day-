@@ -1,0 +1,156 @@
+# Best-friend-day-<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Best Friend Day</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(135deg, #ff9ecf, #ffd6e8, #ffeef6);
+      overflow:hidden;
+    }
+
+    .container{
+      width:90%;
+      max-width:700px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(10px);
+      border-radius:25px;
+      padding:40px;
+      text-align:center;
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float{
+      0%,100%{
+        transform: translateY(0);
+      }
+      50%{
+        transform: translateY(-10px);
+      }
+    }
+
+    h1{
+      font-size:3rem;
+      color:#ff2e7a;
+      margin-bottom:15px;
+    }
+
+    h2{
+      color:#fff;
+      font-size:1.8rem;
+      margin-bottom:20px;
+    }
+
+    p{
+      color:#fff;
+      font-size:1.1rem;
+      line-height:1.8;
+      margin-bottom:25px;
+    }
+
+    .highlight{
+      color:#ff2e7a;
+      font-weight:bold;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:12px 28px;
+      background:#ff2e7a;
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      transition:0.3s;
+      font-weight:bold;
+      box-shadow:0 5px 15px rgba(255,46,122,0.4);
+    }
+
+    .btn:hover{
+      transform: scale(1.08);
+      background:#ff0f67;
+    }
+
+    .hearts{
+      position:absolute;
+      width:100%;
+      height:100%;
+      overflow:hidden;
+      top:0;
+      left:0;
+      z-index:-1;
+    }
+
+    .heart{
+      position:absolute;
+      bottom:-50px;
+      color:white;
+      font-size:20px;
+      animation: rise 8s linear infinite;
+    }
+
+    @keyframes rise{
+      0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+      }
+      30%{
+        opacity:1;
+      }
+      100%{
+        transform:translateY(-1000px) rotate(360deg);
+        opacity:0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hearts">
+    <div class="heart" style="left:10%; animation-delay:0s;">❤</div>
+    <div class="heart" style="left:25%; animation-delay:2s;">❤</div>
+    <div class="heart" style="left:40%; animation-delay:4s;">❤</div>
+    <div class="heart" style="left:55%; animation-delay:1s;">❤</div>
+    <div class="heart" style="left:70%; animation-delay:3s;">❤</div>
+    <div class="heart" style="left:85%; animation-delay:5s;">❤</div>
+  </div>
+
+  <div class="container">
+    <h1>Happy Best Friend Day 💖</h1>
+
+    <h2>To My Amazing Best Friend</h2>
+
+    <p>
+      Thank you for being the person who makes every moment brighter,
+      every laugh louder, and every bad day easier.
+    </p>
+
+    <p>
+      You're not just my best friend,
+      you're my <span class="highlight">favorite human</span>.
+    </p>
+
+    <p>
+      No matter what happens,
+      I’ll always be grateful for our friendship ✨
+    </p>
+
+    <a href="#" class="btn">Forever Besties 🌸</a>
+  </div>
+
+</body>
+</html>
